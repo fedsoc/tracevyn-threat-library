@@ -1,0 +1,63 @@
+name: Build the library
+on:
+  schedule:
+    # Not at a full hour, when GitHub delays or drops runs.
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+    inputs:
+      accept_change:
+        description: "I have looked at why a pack changes by more than 40%"
+        type: boolean
+        default: false
+permissions: {}
+concurrency:
+  group: library
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: swift:6.2-noble
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - run: apt-get update -qq && apt-get install -y -qq curl gh git > /dev/null
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - name: Test
+        run: swift test
+      - name: Compile
+        run: swift build -c release
+      - name: Download the sources
+        run: .build/release/threat-library fetch . downloads
+      - name: Get the last library
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p last
+          if [ -f status.json ]; then gh release download --dir last --pattern '*.pack'; fi
+      - name: Build and sign
+        env:
+          THREAT_LIBRARY_SIGNING_KEY: ${{ secrets.THREAT_LIBRARY_SIGNING_KEY }}
+          CHANGE: ${{ inputs.accept_change && '--accept-change' || '' }}
+        run: .build/release/threat-library build . downloads last out $CHANGE | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          sequence=$(sed -n 's/^  "sequence" : \([0-9]*\),*$/\1/p' out/status.json)
+          [ -n "$sequence" ]
+          git config --global user.name "threat-library"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh release create "$sequence" out/*.pack out/status.json --title "Library $sequence" --notes "See NOTICE.md for the sources and their licences."
+          # What the content network serves. A branch with a single commit, so that the repository doesn't grow.
+          auth="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          mkdir dist && cp out/*.pack NOTICE.md LICENSE dist/
+          (cd dist && git init -q -b dist && git add . && git commit -qm "Library $sequence" && git push -qf "$auth" dist)
+          # Last, because a status without a release would make the next run look for packs that don't exist.
+          cp out/status.json status.json
+          git add status.json && git commit -qm "Library $sequence" && git push -q "$auth" HEAD:main

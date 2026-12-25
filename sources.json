@@ -1,0 +1,517 @@
+[
+  {
+    "id": "cert-polska",
+    "name": "CERT Polska",
+    "pack": "core",
+    "category": "phishing",
+    "use": "block",
+    "licence": {
+      "name": "Any purpose, including commercial",
+      "url": "https://cert.pl/en/warning-list/",
+      "phrase": "may be used by any user for any purpose, including commercial purposes"
+    },
+    "files": [
+      {
+        "url": "https://hole.cert.pl/domains/v2/domains.txt",
+        "format": "lines"
+      }
+    ],
+    "smallest": 60000,
+    "largest": 400000
+  },
+  {
+    "id": "phishing-database",
+    "name": "Phishing.Database",
+    "pack": "core",
+    "category": "phishing",
+    "use": "block",
+    "licence": {
+      "name": "MIT",
+      "url": "https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/LICENSE"
+    },
+    "files": [
+      {
+        "url": "https://phish.co.za/latest/phishing-domains-ACTIVE.txt",
+        "format": "lines"
+      }
+    ],
+    "smallest": 150000,
+    "largest": 900000
+  },
+  {
+    "id": "phishdestroy",
+    "name": "PhishDestroy",
+    "pack": "core",
+    "category": "phishing",
+    "use": "block",
+    "licence": {
+      "name": "MIT",
+      "url": "https://raw.githubusercontent.com/phishdestroy/destroylist/main/LICENSE"
+    },
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/phishdestroy/destroylist/main/list.json",
+        "format": "jsonList"
+      }
+    ],
+    "smallest": 100000,
+    "largest": 700000
+  },
+  {
+    "id": "polkadot-js",
+    "name": "polkadot-js phishing",
+    "pack": "core",
+    "category": "scam",
+    "use": "block",
+    "licence": {
+      "name": "Apache-2.0",
+      "url": "https://raw.githubusercontent.com/polkadot-js/phishing/master/LICENSE"
+    },
+    "files": [
+      {
+        "url": "https://polkadot.js.org/phishing/all.json",
+        "format": "jsonDeny"
+      }
+    ],
+    "smallest": 25000,
+    "largest": 200000
+  },
+  {
+    "id": "durablenapkin",
+    "name": "durablenapkin scamblocklist",
+    "pack": "core",
+    "category": "scam",
+    "use": "block",
+    "licence": {
+      "name": "MIT",
+      "url": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/LICENSE"
+    },
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt",
+        "format": "hosts"
+      }
+    ],
+    "smallest": 500,
+    "largest": 20000
+  },
+  {
+    "id": "eset",
+    "name": "ESET Research",
+    "pack": "core",
+    "category": "malware",
+    "use": "block",
+    "licence": {
+      "name": "BSD-2-Clause",
+      "url": "https://raw.githubusercontent.com/eset/malware-ioc/master/LICENSE"
+    },
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/eset/malware-ioc/master/cloudmensis/samples.sha256",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/eset/malware-ioc/master/dazzlespy/samples.sha256",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/eset/malware-ioc/master/deceptivedevelopment/samples.sha256",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/eset/malware-ioc/master/evasive_panda/samples.sha256",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/eset/malware-ioc/master/gmera/samples.sha256",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/eset/malware-ioc/master/keydnap/samples.sha256",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/eset/malware-ioc/master/oceanlotus/samples.sha256",
+        "format": "sha256"
+      }
+    ],
+    "smallest": 30,
+    "largest": 5000
+  },
+  {
+    "id": "moonlock",
+    "name": "Moonlock Lab",
+    "pack": "core",
+    "category": "malware",
+    "use": "block",
+    "licence": {
+      "name": "CC-BY-4.0",
+      "url": "https://raw.githubusercontent.com/MacPaw/moonlock-lab-ioc/main/README.md",
+      "phrase": "License: CC BY 4.0"
+    },
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/MacPaw/moonlock-lab-ioc/main/threat-report-2026/README.md",
+        "format": "markdown"
+      }
+    ],
+    "smallest": 50,
+    "largest": 5000
+  },
+  {
+    "id": "mvt",
+    "name": "Mobile Verification Toolkit",
+    "pack": "core",
+    "category": "spyware",
+    "use": "block",
+    "licence": {
+      "name": "MIT",
+      "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/LICENSE"
+    },
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2022-06-23_rcs_lab/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2022-06-23_rcs_lab/sha256.txt",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2023-04-11_quadream/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2023-04-11_quadream/file_paths.txt",
+        "format": "filePaths",
+        "campaign": "QuaDream"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2023-04-11_quadream/processes.txt",
+        "format": "processes",
+        "campaign": "QuaDream"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2023-06_01_operation_triangulation/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2023-06_01_operation_triangulation/processes.txt",
+        "format": "processes",
+        "campaign": "Operation Triangulation"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2023-07-25_wyrmspy_dragonegg/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2023-07-25_wyrmspy_dragonegg/ip-addresses.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2023-07-25_wyrmspy_dragonegg/sha256.txt",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2024-12-25_eaglemsgspy/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2024-12-25_eaglemsgspy/ip-addresses.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2024-12-25_eaglemsgspy/sha256.txt",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-03-03_coruna_cryptowaters/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-03-03_coruna_cryptowaters/file_paths.txt",
+        "format": "filePaths",
+        "campaign": "Coruna"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-03-03_coruna_cryptowaters/sha256.txt",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-03-30_darksword/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-03-30_darksword/file_paths.txt",
+        "format": "filePaths",
+        "campaign": "DarkSword"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-03-30_darksword/ip-addresses.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-03-30_darksword/sha256.txt",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-04-09_sio_spyrtacus/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-04-09_sio_spyrtacus/ip-addresses.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-04-23_ips_morpheus/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-04-23_ips_morpheus/ip-addresses.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-05-26_btmob/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-05-26_btmob/ip-addresses.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-05-26_btmob/sha256.txt",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-12-03_robco_ultramob/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-12-03_robco_ultramob/ip-addresses.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-12-03_robco_ultramob/processes.txt",
+        "format": "processes",
+        "campaign": "UltraMob"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/2026-12-03_robco_ultramob/sha256.txt",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/ResidentBat/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/ResidentBat/ip-addresses.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/ResidentBat/sha256.txt",
+        "format": "sha256"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/candiru/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/intellexa_predator/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mvt-project/mvt-indicators/main/intellexa_predator/file_paths.txt",
+        "format": "filePaths",
+        "campaign": "Predator"
+      }
+    ],
+    "smallest": 300,
+    "largest": 20000
+  },
+  {
+    "id": "echap",
+    "name": "Echap",
+    "pack": "core",
+    "category": "stalkerware",
+    "use": "block",
+    "licence": {
+      "name": "CC-BY-4.0",
+      "url": "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/README.md",
+      "phrase": "The content of this repository is licensed under [CC-BY](https://creativecommons.org/licenses/by/4.0/)"
+    },
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts",
+        "format": "lines"
+      }
+    ],
+    "smallest": 300,
+    "largest": 10000
+  },
+  {
+    "id": "lolrmm",
+    "name": "LOLRMM",
+    "pack": "core",
+    "category": "remoteTool",
+    "use": "warn",
+    "licence": {
+      "name": "Apache-2.0",
+      "url": "https://raw.githubusercontent.com/magicsword-io/LOLRMM/main/LICENSE"
+    },
+    "files": [
+      {
+        "url": "https://lolrmm.io/api/rmm_domains.csv",
+        "format": "remoteTools"
+      }
+    ],
+    "smallest": 200,
+    "largest": 5000
+  },
+  {
+    "id": "jarelllama",
+    "name": "jarelllama Scam Blocklist",
+    "pack": "gpl",
+    "category": "scam",
+    "use": "block",
+    "licence": {
+      "name": "GPL-3.0",
+      "url": "https://raw.githubusercontent.com/jarelllama/Scam-Blocklist/main/LICENSE.md"
+    },
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/jarelllama/Scam-Blocklist/main/lists/wildcard_domains/scams.txt",
+        "format": "lines"
+      }
+    ],
+    "smallest": 200000,
+    "largest": 1100000
+  },
+  {
+    "id": "scamsniffer",
+    "name": "ScamSniffer",
+    "pack": "gpl",
+    "category": "scam",
+    "use": "block",
+    "licence": {
+      "name": "GPL-3.0",
+      "url": "https://raw.githubusercontent.com/scamsniffer/scam-database/main/LICENSE"
+    },
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/scamsniffer/scam-database/main/blacklist/domains.json",
+        "format": "jsonList"
+      }
+    ],
+    "smallest": 150000,
+    "largest": 900000
+  },
+  {
+    "id": "ublock-badware",
+    "name": "uBlock Origin Badware risks",
+    "pack": "gpl",
+    "category": "scam",
+    "use": "block",
+    "licence": {
+      "name": "GPL-3.0",
+      "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/LICENSE"
+    },
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/badware.txt",
+        "format": "adblock"
+      }
+    ],
+    "smallest": 1000,
+    "largest": 20000
+  },
+  {
+    "id": "amnesty",
+    "name": "Amnesty International Security Lab",
+    "pack": "amnesty",
+    "category": "spyware",
+    "use": "block",
+    "licence": {
+      "name": "CC-BY",
+      "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/README.md",
+      "phrase": "These indicators are shared under the license [CC-BY]"
+    },
+    "files": [
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2019-10-10_nso_morocco/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2020-03-12_uzbekistan/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2020-03-12_uzbekistan/ips.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2020-06-15_india/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2020-06-15_india/ips.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2020-09-25_finfisher/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2020-09-25_finfisher/ips.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2021-02-24_vietnam/indicators/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2021-02-24_vietnam/indicators/ips.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2021-07-18_nso/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2021-10-07_donot/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2021-12-16_cytrox/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2023-03-29_android_campaign/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2024-05-02_wintego_helios/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2024-12-16_serbia_novispy/domains.txt",
+        "format": "lines"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2021-07-18_nso/processes.txt",
+        "format": "processes",
+        "campaign": "Pegasus"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2021-12-16_cytrox/file_paths.txt",
+        "format": "filePaths",
+        "campaign": "Predator"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2024-12-16_serbia_novispy/sha256.txt",
+        "format": "sha256"
+      }
+    ],
+    "smallest": 1000,
+    "largest": 10000
+  }
+]

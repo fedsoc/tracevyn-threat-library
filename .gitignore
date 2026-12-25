@@ -1,0 +1,6 @@
+.build/
+downloads/
+last/
+out/
+*.key
+.DS_Store
