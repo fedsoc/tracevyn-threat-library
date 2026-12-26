@@ -30,7 +30,7 @@ public enum NeverBlock {
 
     /// Places where strangers get their own name or page. The name itself must never be an entry, because that would
     /// block everyone there. A name under it may be: that is where one person's page lives. Sorted, lower case.
-    public static let sharedNames: [String] = [
+    public static let sharedNames: [String] = ([
         "000webhostapp.com", "amazonaws.com", "appspot.com", "azureedge.net", "azurefd.net", "azurewebsites.net", "backblazeb2.com", "bit.ly",
         "blob.core.windows.net", "blogspot.com", "box.com", "canva.site", "carrd.co", "cloudapp.net", "cloudfront.net", "codepen.io",
         "codesandbox.io", "core.windows.net", "cutt.ly", "ddns.net", "digitaloceanspaces.com", "discord.gg", "dropboxusercontent.com",
@@ -42,7 +42,33 @@ public enum NeverBlock {
         "surge.sh", "sytes.net", "t.co", "t.me", "telegra.ph", "tinyurl.com", "trycloudflare.com", "tumblr.com", "typeform.com", "vercel.app",
         "wasabisys.com", "web.app", "web.core.windows.net", "webflow.io", "weebly.com", "wetransfer.com", "windows.net", "wixsite.com",
         "wordpress.com", "workers.dev", "zapto.org",
-    ].sorted()
+    ] + mailServices).sorted()
+
+    /// Links in the mails of thousands of senders go through these before they reach the site they are about. A scammer can use such a
+    /// service too, and then a careless list names the address all its customers share. Checked against the services' own help pages,
+    /// their communities and link scans on 2026-12-26. Shorteners for text messages are left out on purpose: scammers live there.
+    private static let mailServices: [String] = [
+        "acemlnb.com", "api.elasticemail.com", "app.getresponse.com", "aweber.com", "awstrack.me", "beehiiv.com", "bhclick.com",
+        "cc.rs6.net", "cl.exct.net", "click.convertkit-mail.com", "click.kit-mail3.com", "click.mailersend.net", "click.mlsend.com",
+        "click.mlsend2.com", "click.pstmrk.it", "clicks.aweber.com", "cmail19.com", "cmail20.com", "convertkit-mail.com",
+        "ct.eu.sendgrid.net", "ct.klclick.com", "ct.sendgrid.net", "ctrk.klclick.com", "ctrk.klclick1.com", "ctrk.klclick2.com",
+        "ctrk.klclick3.com", "customeriomail.com", "dripemail2.com", "e-eu.customeriomail.com", "e.customeriomail.com",
+        "elasticemail.com", "emlnk.com", "en25.com", "eu.iterable.com", "eu.sendgrid.net", "eu.spgo.io", "exct.net", "getresponse.com",
+        "go.pardot.com", "hubspotlinks.com", "intercom-clicks.com", "iterable.com", "kit-mail3.com", "klclick.com", "klclick1.com",
+        "klclick2.com", "klclick3.com", "link.mail.beehiiv.com", "links.eu.iterable.com", "links.iterable.com", "list-manage.com",
+        "mail.beehiiv.com", "mailersend.net", "maillist-manage.net", "mandrillapp.com", "mjt.lu", "mlsend.com", "mlsend2.com",
+        "na1.hubspotlinks.com", "pardot.com", "pstmrk.it", "r20.rs6.net", "rs6.net", "rsys1.com", "sendgrid.net", "sendibt2.com",
+        "sendibt3.com", "soundestlink.com", "spgo.io", "t.dripemail2.com", "t.en25.com", "trk.klclick.com", "trk.klclick3.com",
+    ]
+        // One name for each data center.
+        + (1...30).map { "us\($0).list-manage.com" }
+        + (1...50).flatMap { ["s\($0).exct.net", "cl.s\($0).exct.net"] }
+        + [
+            "af-south-1", "ap-east-2", "ap-northeast-1", "ap-northeast-2", "ap-northeast-3", "ap-south-1", "ap-south-2", "ap-southeast-1",
+            "ap-southeast-2", "ap-southeast-3", "ap-southeast-4", "ap-southeast-5", "ap-southeast-6", "ap-southeast-7", "ca-central-1", "ca-west-1",
+            "eu-central-1", "eu-central-2", "eu-north-1", "eu-south-1", "eu-south-2", "eu-west-1", "eu-west-2", "eu-west-3", "il-central-1",
+            "me-central-1", "me-south-1", "mx-central-1", "sa-east-1", "us-east-1", "us-east-2", "us-gov-east-1", "us-gov-west-1", "us-west-1", "us-west-2",
+        ].flatMap { ["\($0).awstrack.me", "r.\($0).awstrack.me"] }
 
     private static let protected = Set(protectedNames)
     private static let shared = Set(sharedNames)

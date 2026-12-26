@@ -34,6 +34,8 @@ pages.dev
         #expect(screen.verdict(on: "co.uk") == .shared)
         #expect(screen.verdict(on: "github.io") == .shared)
         #expect(screen.verdict(on: "evil.github.io") == .keep)
+        #expect(screen.verdict(on: "ctrk.klclick.com") == .shared, "Links in the mails of thousands of senders")
+        #expect(screen.verdict(on: "u123.ct.sendgrid.net") == .keep, "One sender's own name")
         #expect(screen.verdict(on: "big.example") == .popular)
         #expect(screen.verdict(on: "www.shop.co.uk") == .popular)
         #expect(screen.verdict(on: "evil.pages.dev") == .keep)
