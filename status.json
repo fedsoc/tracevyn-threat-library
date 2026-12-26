@@ -1,10 +1,10 @@
 {
-  "createdAt" : "2026-12-26T04:28:53Z",
+  "createdAt" : "2026-12-26T18:25:02Z",
   "packs" : [
     {
       "counts" : {
         "addresses" : 5544,
-        "domains" : 788865,
+        "domains" : 788813,
         "hashes" : 458,
         "numbers" : 0,
         "popular" : 0
@@ -14,7 +14,7 @@
     {
       "counts" : {
         "addresses" : 54,
-        "domains" : 828710,
+        "domains" : 828815,
         "hashes" : 0,
         "numbers" : 0,
         "popular" : 0
@@ -32,18 +32,16 @@
       "pack" : "amnesty"
     }
   ],
-  "sequence" : 2026122601,
+  "sequence" : 2026122602,
   "sources" : [
     {
-      "entries" : 129961,
+      "entries" : 129772,
       "id" : "cert-polska",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "CERT Polska",
       "neverBlocked" : 0,
       "popular" : [
-        "05kgz.mjt.lu",
         "cloudflare.vc",
-        "gain-access.to",
         "eonpru.b-cdn.net",
         "wevrel.b-cdn.net",
         "buiropt.b-cdn.net",
@@ -56,7 +54,6 @@
         "iyyfouyui.b-cdn.net",
         "agata2210.systeme.io",
         "akaramento.b-cdn.net",
-        "mcqhe7hbb.cc.rs6.net",
         "sariduniya.b-cdn.net",
         "a387-biuro.systeme.io",
         "avq.ukm.mybluehost.me",
@@ -85,21 +82,24 @@
         "storeagepage.b-cdn.net",
         "lokalizatorpl.b-cdn.net",
         "wemabanks-xyz.b-cdn.net",
-        "u2309924.ct.sendgrid.net",
         "bochinapoctzata.b-cdn.net",
         "pocztabochinapl.b-cdn.net",
         "serwis-onet.neocities.org",
         "stagesuccess.wpengine.com",
-        "surutubochinapl.b-cdn.net"
+        "surutubochinapl.b-cdn.net",
+        "interia-auth.neocities.org",
+        "kontaktowapoczta.b-cdn.net",
+        "9164f4f2ae625aec.lolipop.jp",
+        "pocztainformujemy.b-cdn.net"
       ],
-      "popularCount" : 89
+      "popularCount" : 74
     },
     {
-      "entries" : 386775,
+      "entries" : 386807,
       "id" : "phishing-database",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "Phishing.Database",
-      "neverBlocked" : 113,
+      "neverBlocked" : 119,
       "popular" : [
         "x.co",
         "2m.ma",
@@ -143,21 +143,21 @@
         "paste.ee",
         "zaap.bio",
         "123pan.cn",
-        "a.rs6.net",
         "abload.de",
         "allmy.bio",
         "amazon.ie",
         "aph.at.ua",
         "dweb.link",
         "h.tiny.cc",
-        "mylink.la"
+        "mylink.la",
+        "s.yam.com"
       ],
-      "popularCount" : 6417
+      "popularCount" : 6379
     },
     {
-      "entries" : 244439,
+      "entries" : 244517,
       "id" : "phishdestroy",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "PhishDestroy",
       "neverBlocked" : 44,
       "popular" : [
@@ -183,10 +183,6 @@
         "telegram.im",
         "teletype.in",
         "viber.click",
-        "winvest.com",
-        "006l5.mjt.lu",
-        "018uh.mjt.lu",
-        "01vhl.mjt.lu",
         "flashusdt.co",
         "ifbh.oe24.at",
         "limewire.com",
@@ -197,7 +193,6 @@
         "nostrabet.com",
         "plug.ghost.io",
         "sendspace.com",
-        "freewallet.org",
         "goodcrypto.app",
         "learn.ghost.io",
         "ledger-cli.org",
@@ -210,14 +205,19 @@
         "mail1.libero.it",
         "proweb.ghost.io",
         "startb.ghost.io",
-        "startd.ghost.io"
+        "startd.ghost.io",
+        "startf.ghost.io",
+        "starti.ghost.io",
+        "startk.ghost.io",
+        "thegamehaus.com",
+        "trezor.ghost.io"
       ],
-      "popularCount" : 980
+      "popularCount" : 970
     },
     {
       "entries" : 53993,
       "id" : "polkadot-js",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "polkadot-js phishing",
       "neverBlocked" : 12,
       "popular" : [
@@ -247,9 +247,9 @@
       "popularCount" : 22
     },
     {
-      "entries" : 2088,
+      "entries" : 2090,
       "id" : "durablenapkin",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "durablenapkin scamblocklist",
       "neverBlocked" : 0,
       "popular" : [
@@ -309,7 +309,7 @@
     {
       "entries" : 171,
       "id" : "eset",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "ESET Research",
       "neverBlocked" : 0,
       "popular" : [
@@ -320,7 +320,7 @@
     {
       "entries" : 125,
       "id" : "moonlock",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "Moonlock Lab",
       "neverBlocked" : 0,
       "popular" : [
@@ -331,7 +331,7 @@
     {
       "entries" : 1537,
       "id" : "mvt",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "Mobile Verification Toolkit",
       "neverBlocked" : 0,
       "popular" : [
@@ -340,13 +340,12 @@
       "popularCount" : 0
     },
     {
-      "entries" : 916,
+      "entries" : 917,
       "id" : "echap",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "Echap",
       "neverBlocked" : 0,
       "popular" : [
-        "xnspy.com",
         "snoopza.com",
         "traccar.org",
         "www.bark.us",
@@ -360,12 +359,12 @@
         "tun-cos-1258344701.file.myqcloud.com",
         "waws-prod-blu-247-e7b3.eastus.cloudapp.azure.com"
       ],
-      "popularCount" : 13
+      "popularCount" : 12
     },
     {
       "entries" : 570,
       "id" : "lolrmm",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "LOLRMM",
       "neverBlocked" : 19,
       "popular" : [
@@ -374,11 +373,11 @@
       "popularCount" : 0
     },
     {
-      "entries" : 462584,
+      "entries" : 462591,
       "id" : "jarelllama",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "jarelllama Scam Blocklist",
-      "neverBlocked" : 38,
+      "neverBlocked" : 41,
       "popular" : [
         "za.pl",
         "cex.io",
@@ -417,7 +416,6 @@
         "miravia.es",
         "sbobet.com",
         "vevioz.com",
-        "acemlnb.com",
         "admitad.com",
         "babolat.com",
         "fanttik.com",
@@ -429,16 +427,17 @@
         "scamdoc.com",
         "sinequa.com",
         "tamaris.com",
-        "triple-a.io"
+        "triple-a.io",
+        "twf.home.pl"
       ],
-      "popularCount" : 6107
+      "popularCount" : 6097
     },
     {
-      "entries" : 367211,
+      "entries" : 367309,
       "id" : "scamsniffer",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "ScamSniffer",
-      "neverBlocked" : 69,
+      "neverBlocked" : 74,
       "popular" : [
         "lc.cx",
         "tr.ee",
@@ -459,7 +458,6 @@
         "digiday.com",
         "inews.co.uk",
         "planful.com",
-        "r20.rs6.net",
         "www.pfan.cn",
         "www.tsum.ru",
         "www.ubp.com",
@@ -489,14 +487,15 @@
         "coinpaprika.com",
         "gouden11.hln.be",
         "solsnipebot.com",
-        "www.dbpia.co.kr"
+        "www.dbpia.co.kr",
+        "arf.berkeley.edu"
       ],
-      "popularCount" : 333
+      "popularCount" : 294
     },
     {
       "entries" : 3147,
       "id" : "ublock-badware",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "uBlock Origin Badware risks",
       "neverBlocked" : 1,
       "popular" : [
@@ -548,7 +547,7 @@
     {
       "entries" : 4385,
       "id" : "amnesty",
-      "lastGood" : "2026-12-26T04:28:53Z",
+      "lastGood" : "2026-12-26T18:25:02Z",
       "name" : "Amnesty International Security Lab",
       "neverBlocked" : 0,
       "popular" : [
