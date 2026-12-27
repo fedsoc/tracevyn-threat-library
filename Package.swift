@@ -3,7 +3,13 @@ import PackageDescription
 
 // Apple's systems bring the cryptography along. Elsewhere it comes from Apple's open package with the same interface.
 #if os(Linux)
-let packages: [Package.Dependency] = [.package(url: "https://github.com/apple/swift-crypto.git", from: "4.0.0")]
+// Exactly these, because their code runs where the signing key is. A tag can be moved to other code, a commit can't.
+let packages: [Package.Dependency] = [
+    // 4.5.2
+    .package(url: "https://github.com/apple/swift-crypto.git", revision: "da9d28d69ebe3894b18376c8f2395c2f37b8448f"),
+    // 1.8.1, which swift-crypto uses
+    .package(url: "https://github.com/apple/swift-asn1.git", revision: "298eca20ac3bff311aea140d21ee221f1cc04460"),
+]
 let crypto: [Target.Dependency] = [.product(name: "Crypto", package: "swift-crypto")]
 #else
 let packages: [Package.Dependency] = []
