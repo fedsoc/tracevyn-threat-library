@@ -1,10 +1,10 @@
 {
-  "createdAt" : "2026-12-26T18:25:02Z",
+  "createdAt" : "2026-12-27T01:11:50Z",
   "packs" : [
     {
       "counts" : {
         "addresses" : 5544,
-        "domains" : 788813,
+        "domains" : 788708,
         "hashes" : 458,
         "numbers" : 0,
         "popular" : 0
@@ -32,12 +32,12 @@
       "pack" : "amnesty"
     }
   ],
-  "sequence" : 2026122602,
+  "sequence" : 2026122701,
   "sources" : [
     {
-      "entries" : 129772,
+      "entries" : 129648,
       "id" : "cert-polska",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "CERT Polska",
       "neverBlocked" : 0,
       "popular" : [
@@ -95,11 +95,11 @@
       "popularCount" : 74
     },
     {
-      "entries" : 386807,
+      "entries" : 386777,
       "id" : "phishing-database",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "Phishing.Database",
-      "neverBlocked" : 119,
+      "neverBlocked" : 118,
       "popular" : [
         "x.co",
         "2m.ma",
@@ -140,7 +140,6 @@
         "mpago.la",
         "name.com",
         "nxcli.io",
-        "paste.ee",
         "zaap.bio",
         "123pan.cn",
         "abload.de",
@@ -150,18 +149,20 @@
         "dweb.link",
         "h.tiny.cc",
         "mylink.la",
-        "s.yam.com"
+        "s.yam.com",
+        "u.ethz.ch"
       ],
-      "popularCount" : 6379
+      "popularCount" : 6377
     },
     {
-      "entries" : 244517,
+      "entries" : 244555,
       "id" : "phishdestroy",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "PhishDestroy",
       "neverBlocked" : 44,
       "popular" : [
         "vo.la",
+        "did.li",
         "maya.ph",
         "mez.ink",
         "surl.lt",
@@ -209,15 +210,14 @@
         "startf.ghost.io",
         "starti.ghost.io",
         "startk.ghost.io",
-        "thegamehaus.com",
-        "trezor.ghost.io"
+        "thegamehaus.com"
       ],
-      "popularCount" : 970
+      "popularCount" : 971
     },
     {
       "entries" : 53993,
       "id" : "polkadot-js",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "polkadot-js phishing",
       "neverBlocked" : 12,
       "popular" : [
@@ -249,7 +249,7 @@
     {
       "entries" : 2090,
       "id" : "durablenapkin",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "durablenapkin scamblocklist",
       "neverBlocked" : 0,
       "popular" : [
@@ -309,7 +309,7 @@
     {
       "entries" : 171,
       "id" : "eset",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "ESET Research",
       "neverBlocked" : 0,
       "popular" : [
@@ -320,7 +320,7 @@
     {
       "entries" : 125,
       "id" : "moonlock",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "Moonlock Lab",
       "neverBlocked" : 0,
       "popular" : [
@@ -331,7 +331,7 @@
     {
       "entries" : 1537,
       "id" : "mvt",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "Mobile Verification Toolkit",
       "neverBlocked" : 0,
       "popular" : [
@@ -342,7 +342,7 @@
     {
       "entries" : 917,
       "id" : "echap",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "Echap",
       "neverBlocked" : 0,
       "popular" : [
@@ -364,7 +364,7 @@
     {
       "entries" : 570,
       "id" : "lolrmm",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "LOLRMM",
       "neverBlocked" : 19,
       "popular" : [
@@ -375,7 +375,7 @@
     {
       "entries" : 462591,
       "id" : "jarelllama",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "jarelllama Scam Blocklist",
       "neverBlocked" : 41,
       "popular" : [
@@ -435,7 +435,7 @@
     {
       "entries" : 367309,
       "id" : "scamsniffer",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "ScamSniffer",
       "neverBlocked" : 74,
       "popular" : [
@@ -495,7 +495,7 @@
     {
       "entries" : 3147,
       "id" : "ublock-badware",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "uBlock Origin Badware risks",
       "neverBlocked" : 1,
       "popular" : [
@@ -547,7 +547,7 @@
     {
       "entries" : 4385,
       "id" : "amnesty",
-      "lastGood" : "2026-12-26T18:25:02Z",
+      "lastGood" : "2026-12-27T01:11:50Z",
       "name" : "Amnesty International Security Lab",
       "neverBlocked" : 0,
       "popular" : [
