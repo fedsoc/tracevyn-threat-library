@@ -1,10 +1,10 @@
 {
-  "createdAt" : "2026-12-27T04:30:43Z",
+  "createdAt" : "2026-12-28T04:33:55Z",
   "packs" : [
     {
       "counts" : {
         "addresses" : 5544,
-        "domains" : 788792,
+        "domains" : 788769,
         "hashes" : 458,
         "numbers" : 0,
         "popular" : 0
@@ -13,8 +13,8 @@
     },
     {
       "counts" : {
-        "addresses" : 54,
-        "domains" : 828815,
+        "addresses" : 55,
+        "domains" : 828936,
         "hashes" : 0,
         "numbers" : 0,
         "popular" : 0
@@ -32,12 +32,12 @@
       "pack" : "amnesty"
     }
   ],
-  "sequence" : 2026122702,
+  "sequence" : 2026122801,
   "sources" : [
     {
-      "entries" : 129662,
+      "entries" : 129461,
       "id" : "cert-polska",
-      "lastGood" : "2026-12-27T04:30:43Z",
+      "lastGood" : "2026-12-28T04:33:55Z",
       "name" : "CERT Polska",
       "neverBlocked" : 0,
       "popular" : [
@@ -57,7 +57,6 @@
         "sariduniya.b-cdn.net",
         "a387-biuro.systeme.io",
         "avq.ukm.mybluehost.me",
-        "bry.hpj.mybluehost.me",
         "danex-3.jimdosite.com",
         "dp23100971.lolipop.jp",
         "lrz.ebt.mybluehost.me",
@@ -90,14 +89,15 @@
         "interia-auth.neocities.org",
         "kontaktowapoczta.b-cdn.net",
         "9164f4f2ae625aec.lolipop.jp",
-        "pocztainformujemy.b-cdn.net"
+        "pocztainformujemy.b-cdn.net",
+        "sekretariatpoctza.b-cdn.net"
       ],
-      "popularCount" : 74
+      "popularCount" : 73
     },
     {
       "entries" : 386777,
       "id" : "phishing-database",
-      "lastGood" : "2026-12-27T04:30:43Z",
+      "lastGood" : "2026-12-28T04:33:55Z",
       "name" : "Phishing.Database",
       "neverBlocked" : 118,
       "popular" : [
@@ -155,9 +155,9 @@
       "popularCount" : 6377
     },
     {
-      "entries" : 244626,
+      "entries" : 244799,
       "id" : "phishdestroy",
-      "lastGood" : "2026-12-27T04:30:43Z",
+      "lastGood" : "2026-12-28T04:33:55Z",
       "name" : "PhishDestroy",
       "neverBlocked" : 44,
       "popular" : [
@@ -184,6 +184,7 @@
         "telegram.im",
         "teletype.in",
         "viber.click",
+        "winvest.com",
         "flashusdt.co",
         "ifbh.oe24.at",
         "limewire.com",
@@ -194,6 +195,7 @@
         "nostrabet.com",
         "plug.ghost.io",
         "sendspace.com",
+        "freewallet.org",
         "goodcrypto.app",
         "learn.ghost.io",
         "ledger-cli.org",
@@ -208,16 +210,14 @@
         "startb.ghost.io",
         "startd.ghost.io",
         "startf.ghost.io",
-        "starti.ghost.io",
-        "startk.ghost.io",
-        "thegamehaus.com"
+        "starti.ghost.io"
       ],
-      "popularCount" : 971
+      "popularCount" : 973
     },
     {
       "entries" : 53993,
       "id" : "polkadot-js",
-      "lastGood" : "2026-12-27T04:30:43Z",
+      "lastGood" : "2026-12-28T04:33:55Z",
       "name" : "polkadot-js phishing",
       "neverBlocked" : 12,
       "popular" : [
@@ -247,9 +247,9 @@
       "popularCount" : 22
     },
     {
-      "entries" : 2090,
+      "entries" : 2091,
       "id" : "durablenapkin",
-      "lastGood" : "2026-12-27T04:30:43Z",
+      "lastGood" : "2026-12-28T04:33:55Z",
       "name" : "durablenapkin scamblocklist",
       "neverBlocked" : 0,
       "popular" : [
@@ -309,7 +309,7 @@
     {
       "entries" : 171,
       "id" : "eset",
-      "lastGood" : "2026-12-27T04:30:43Z",
+      "lastGood" : "2026-12-28T04:33:55Z",
       "name" : "ESET Research",
       "neverBlocked" : 0,
       "popular" : [
@@ -320,7 +320,7 @@
     {
       "entries" : 125,
       "id" : "moonlock",
-      "lastGood" : "2026-12-27T04:30:43Z",
+      "lastGood" : "2026-12-28T04:33:55Z",
       "name" : "Moonlock Lab",
       "neverBlocked" : 0,
       "popular" : [
@@ -331,7 +331,7 @@
     {
       "entries" : 1537,
       "id" : "mvt",
-      "lastGood" : "2026-12-27T04:30:43Z",
+      "lastGood" : "2026-12-28T04:33:55Z",
       "name" : "Mobile Verification Toolkit",
       "neverBlocked" : 0,
       "popular" : [
@@ -340,12 +340,13 @@
       "popularCount" : 0
     },
     {
-      "entries" : 917,
+      "entries" : 916,
       "id" : "echap",
-      "lastGood" : "2026-12-27T04:30:43Z",
+      "lastGood" : "2026-12-28T04:33:55Z",
       "name" : "Echap",
       "neverBlocked" : 0,
       "popular" : [
+        "xnspy.com",
         "snoopza.com",
         "traccar.org",
         "www.bark.us",
@@ -359,12 +360,12 @@
         "tun-cos-1258344701.file.myqcloud.com",
         "waws-prod-blu-247-e7b3.eastus.cloudapp.azure.com"
       ],
-      "popularCount" : 12
+      "popularCount" : 13
     },
     {
       "entries" : 570,
       "id" : "lolrmm",
-      "lastGood" : "2026-12-27T04:30:43Z",
+      "lastGood" : "2026-12-28T04:33:55Z",
       "name" : "LOLRMM",
       "neverBlocked" : 19,
       "popular" : [
@@ -375,7 +376,7 @@
     {
       "entries" : 462591,
       "id" : "jarelllama",
-      "lastGood" : "2026-12-27T04:30:43Z",
+      "lastGood" : "2026-12-28T04:33:55Z",
       "name" : "jarelllama Scam Blocklist",
       "neverBlocked" : 41,
       "popular" : [
@@ -433,9 +434,9 @@
       "popularCount" : 6097
     },
     {
-      "entries" : 367309,
+      "entries" : 367430,
       "id" : "scamsniffer",
-      "lastGood" : "2026-12-27T04:30:43Z",
+      "lastGood" : "2026-12-28T04:33:55Z",
       "name" : "ScamSniffer",
       "neverBlocked" : 74,
       "popular" : [
@@ -493,9 +494,9 @@
       "popularCount" : 294
     },
     {
-      "entries" : 3147,
+      "entries" : 3148,
       "id" : "ublock-badware",
-      "lastGood" : "2026-12-27T04:30:43Z",
+      "lastGood" : "2026-12-28T04:33:55Z",
       "name" : "uBlock Origin Badware risks",
       "neverBlocked" : 1,
       "popular" : [
@@ -545,15 +546,16 @@
       "popularCount" : 42
     },
     {
-      "entries" : 4385,
+      "entries" : 4298,
       "id" : "amnesty",
       "lastGood" : "2026-12-27T04:30:43Z",
       "name" : "Amnesty International Security Lab",
       "neverBlocked" : 0,
       "popular" : [
-        "rollingslot.org"
+
       ],
-      "popularCount" : 1
+      "popularCount" : 0,
+      "problem" : "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2024-12-16_serbia_novispy/sha256.txt can't be downloaded"
     }
   ]
 }
