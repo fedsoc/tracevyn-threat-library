@@ -1,10 +1,10 @@
 {
-  "createdAt" : "2026-12-31T04:31:44Z",
+  "createdAt" : "2027-01-01T04:31:36Z",
   "packs" : [
     {
       "counts" : {
         "addresses" : 5544,
-        "domains" : 789775,
+        "domains" : 789774,
         "hashes" : 458,
         "numbers" : 0,
         "popular" : 0
@@ -13,8 +13,8 @@
     },
     {
       "counts" : {
-        "addresses" : 57,
-        "domains" : 829172,
+        "addresses" : 59,
+        "domains" : 829219,
         "hashes" : 0,
         "numbers" : 0,
         "popular" : 0
@@ -32,16 +32,17 @@
       "pack" : "amnesty"
     }
   ],
-  "sequence" : 2026123101,
+  "sequence" : 2027010101,
   "sources" : [
     {
-      "entries" : 129774,
+      "entries" : 129512,
       "id" : "cert-polska",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "CERT Polska",
       "neverBlocked" : 0,
       "popular" : [
         "cloudflare.vc",
+        "gain-access.to",
         "eonpru.b-cdn.net",
         "wevrel.b-cdn.net",
         "buiropt.b-cdn.net",
@@ -89,15 +90,14 @@
         "interia-auth.neocities.org",
         "kontaktowapoczta.b-cdn.net",
         "9164f4f2ae625aec.lolipop.jp",
-        "pocztainformujemy.b-cdn.net",
-        "sekretariatpoctza.b-cdn.net"
+        "pocztainformujemy.b-cdn.net"
       ],
-      "popularCount" : 73
+      "popularCount" : 74
     },
     {
-      "entries" : 386796,
+      "entries" : 386782,
       "id" : "phishing-database",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "Phishing.Database",
       "neverBlocked" : 118,
       "popular" : [
@@ -152,17 +152,18 @@
         "s.yam.com",
         "u.ethz.ch"
       ],
-      "popularCount" : 6358
+      "popularCount" : 6372
     },
     {
-      "entries" : 245467,
+      "entries" : 245713,
       "id" : "phishdestroy",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "PhishDestroy",
       "neverBlocked" : 44,
       "popular" : [
         "vo.la",
         "did.li",
+        "blsp.gl",
         "maya.ph",
         "mez.ink",
         "surl.lt",
@@ -194,7 +195,6 @@
         "nostrabet.com",
         "plug.ghost.io",
         "sendspace.com",
-        "freewallet.org",
         "goodcrypto.app",
         "learn.ghost.io",
         "ledger-cli.org",
@@ -212,15 +212,16 @@
         "starti.ghost.io",
         "startk.ghost.io"
       ],
-      "popularCount" : 981
+      "popularCount" : 1003
     },
     {
-      "entries" : 53993,
+      "entries" : 53992,
       "id" : "polkadot-js",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "polkadot-js phishing",
       "neverBlocked" : 12,
       "popular" : [
+        "dfdl.com",
         "mooo.com",
         "elementfx.com",
         "webapp.ghost.io",
@@ -244,12 +245,12 @@
         "metamaskusalogin.mystrikingly.com",
         "walletconnect-dapps.mystrikingly.com"
       ],
-      "popularCount" : 22
+      "popularCount" : 23
     },
     {
-      "entries" : 2089,
+      "entries" : 2086,
       "id" : "durablenapkin",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "durablenapkin scamblocklist",
       "neverBlocked" : 0,
       "popular" : [
@@ -309,7 +310,7 @@
     {
       "entries" : 171,
       "id" : "eset",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "ESET Research",
       "neverBlocked" : 0,
       "popular" : [
@@ -320,7 +321,7 @@
     {
       "entries" : 125,
       "id" : "moonlock",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "Moonlock Lab",
       "neverBlocked" : 0,
       "popular" : [
@@ -331,7 +332,7 @@
     {
       "entries" : 1537,
       "id" : "mvt",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "Mobile Verification Toolkit",
       "neverBlocked" : 0,
       "popular" : [
@@ -340,13 +341,12 @@
       "popularCount" : 0
     },
     {
-      "entries" : 916,
+      "entries" : 917,
       "id" : "echap",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "Echap",
       "neverBlocked" : 0,
       "popular" : [
-        "xnspy.com",
         "snoopza.com",
         "traccar.org",
         "www.bark.us",
@@ -360,12 +360,12 @@
         "tun-cos-1258344701.file.myqcloud.com",
         "waws-prod-blu-247-e7b3.eastus.cloudapp.azure.com"
       ],
-      "popularCount" : 13
+      "popularCount" : 12
     },
     {
       "entries" : 570,
       "id" : "lolrmm",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "LOLRMM",
       "neverBlocked" : 19,
       "popular" : [
@@ -374,9 +374,9 @@
       "popularCount" : 0
     },
     {
-      "entries" : 462593,
+      "entries" : 462592,
       "id" : "jarelllama",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "jarelllama Scam Blocklist",
       "neverBlocked" : 41,
       "popular" : [
@@ -431,12 +431,12 @@
         "triple-a.io",
         "twf.home.pl"
       ],
-      "popularCount" : 6095
+      "popularCount" : 6096
     },
     {
-      "entries" : 367612,
+      "entries" : 367662,
       "id" : "scamsniffer",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "ScamSniffer",
       "neverBlocked" : 74,
       "popular" : [
@@ -496,7 +496,7 @@
     {
       "entries" : 3202,
       "id" : "ublock-badware",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "uBlock Origin Badware risks",
       "neverBlocked" : 1,
       "popular" : [
@@ -548,7 +548,7 @@
     {
       "entries" : 4385,
       "id" : "amnesty",
-      "lastGood" : "2026-12-31T04:31:44Z",
+      "lastGood" : "2027-01-01T04:31:36Z",
       "name" : "Amnesty International Security Lab",
       "neverBlocked" : 0,
       "popular" : [
