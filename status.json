@@ -1,10 +1,10 @@
 {
-  "createdAt" : "2027-01-01T04:31:36Z",
+  "createdAt" : "2027-01-02T04:29:21Z",
   "packs" : [
     {
       "counts" : {
         "addresses" : 5544,
-        "domains" : 789774,
+        "domains" : 789662,
         "hashes" : 458,
         "numbers" : 0,
         "popular" : 0
@@ -14,7 +14,7 @@
     {
       "counts" : {
         "addresses" : 59,
-        "domains" : 829219,
+        "domains" : 829260,
         "hashes" : 0,
         "numbers" : 0,
         "popular" : 0
@@ -32,12 +32,12 @@
       "pack" : "amnesty"
     }
   ],
-  "sequence" : 2027010101,
+  "sequence" : 2027010201,
   "sources" : [
     {
-      "entries" : 129512,
+      "entries" : 129186,
       "id" : "cert-polska",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "CERT Polska",
       "neverBlocked" : 0,
       "popular" : [
@@ -95,11 +95,11 @@
       "popularCount" : 74
     },
     {
-      "entries" : 386782,
+      "entries" : 386821,
       "id" : "phishing-database",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "Phishing.Database",
-      "neverBlocked" : 118,
+      "neverBlocked" : 119,
       "popular" : [
         "x.co",
         "2m.ma",
@@ -152,12 +152,12 @@
         "s.yam.com",
         "u.ethz.ch"
       ],
-      "popularCount" : 6372
+      "popularCount" : 6360
     },
     {
-      "entries" : 245713,
+      "entries" : 245865,
       "id" : "phishdestroy",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "PhishDestroy",
       "neverBlocked" : 44,
       "popular" : [
@@ -195,6 +195,7 @@
         "nostrabet.com",
         "plug.ghost.io",
         "sendspace.com",
+        "freewallet.org",
         "goodcrypto.app",
         "learn.ghost.io",
         "ledger-cli.org",
@@ -209,15 +210,14 @@
         "startb.ghost.io",
         "startd.ghost.io",
         "startf.ghost.io",
-        "starti.ghost.io",
-        "startk.ghost.io"
+        "starti.ghost.io"
       ],
-      "popularCount" : 1003
+      "popularCount" : 1006
     },
     {
       "entries" : 53992,
       "id" : "polkadot-js",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "polkadot-js phishing",
       "neverBlocked" : 12,
       "popular" : [
@@ -250,7 +250,7 @@
     {
       "entries" : 2086,
       "id" : "durablenapkin",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "durablenapkin scamblocklist",
       "neverBlocked" : 0,
       "popular" : [
@@ -310,7 +310,7 @@
     {
       "entries" : 171,
       "id" : "eset",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "ESET Research",
       "neverBlocked" : 0,
       "popular" : [
@@ -321,7 +321,7 @@
     {
       "entries" : 125,
       "id" : "moonlock",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "Moonlock Lab",
       "neverBlocked" : 0,
       "popular" : [
@@ -332,7 +332,7 @@
     {
       "entries" : 1537,
       "id" : "mvt",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "Mobile Verification Toolkit",
       "neverBlocked" : 0,
       "popular" : [
@@ -341,12 +341,13 @@
       "popularCount" : 0
     },
     {
-      "entries" : 917,
+      "entries" : 921,
       "id" : "echap",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "Echap",
       "neverBlocked" : 0,
       "popular" : [
+        "xnspy.com",
         "snoopza.com",
         "traccar.org",
         "www.bark.us",
@@ -360,12 +361,12 @@
         "tun-cos-1258344701.file.myqcloud.com",
         "waws-prod-blu-247-e7b3.eastus.cloudapp.azure.com"
       ],
-      "popularCount" : 12
+      "popularCount" : 13
     },
     {
       "entries" : 570,
       "id" : "lolrmm",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "LOLRMM",
       "neverBlocked" : 19,
       "popular" : [
@@ -374,9 +375,9 @@
       "popularCount" : 0
     },
     {
-      "entries" : 462592,
+      "entries" : 462591,
       "id" : "jarelllama",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "jarelllama Scam Blocklist",
       "neverBlocked" : 41,
       "popular" : [
@@ -427,16 +428,16 @@
         "ourtime.com",
         "scamdoc.com",
         "sinequa.com",
+        "stylewe.com",
         "tamaris.com",
-        "triple-a.io",
-        "twf.home.pl"
+        "triple-a.io"
       ],
-      "popularCount" : 6096
+      "popularCount" : 6097
     },
     {
-      "entries" : 367662,
+      "entries" : 367703,
       "id" : "scamsniffer",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "ScamSniffer",
       "neverBlocked" : 74,
       "popular" : [
@@ -491,12 +492,12 @@
         "www.dbpia.co.kr",
         "arf.berkeley.edu"
       ],
-      "popularCount" : 294
+      "popularCount" : 295
     },
     {
-      "entries" : 3202,
+      "entries" : 3203,
       "id" : "ublock-badware",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "uBlock Origin Badware risks",
       "neverBlocked" : 1,
       "popular" : [
@@ -548,7 +549,7 @@
     {
       "entries" : 4385,
       "id" : "amnesty",
-      "lastGood" : "2027-01-01T04:31:36Z",
+      "lastGood" : "2027-01-02T04:29:21Z",
       "name" : "Amnesty International Security Lab",
       "neverBlocked" : 0,
       "popular" : [
